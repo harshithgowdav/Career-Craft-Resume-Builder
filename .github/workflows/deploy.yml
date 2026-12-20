@@ -35,6 +35,7 @@ jobs:
         working-directory: client
         env:
           VITE_GOOGLE_CLIENT_ID: ${{ vars.VITE_GOOGLE_CLIENT_ID }}
+          VITE_API_URL: ${{ vars.VITE_API_URL }}
         run: npm run build -- --base=/Career-Craft-Resume-Builder/
 
       - name: Setup GitHub Pages
